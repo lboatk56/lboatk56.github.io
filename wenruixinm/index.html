@@ -1,0 +1,999 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>溫芮欣M豆传媒_温芮欣内容创作_温芮欣影像品牌</title>
+<meta name="description" content="溫芮欣M豆传媒是专注影像创作与内容出品的品牌，提供短片制作、视觉策划、艺人合作与内容分发服务，以温芮欣的审美理念打造有温度的影像作品。">
+<meta name="keywords" content="溫芮欣M豆传媒,温芮欣,温芮欣影像,温芮欣内容创作,M豆传媒">
+<meta name="author" content="溫芮欣M豆传媒">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="溫芮欣M豆传媒_温芮欣内容创作_温芮欣影像品牌">
+<meta property="og:description" content="溫芮欣M豆传媒专注影像创作与内容出品，以温芮欣的审美理念打造有温度的影像作品。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1c2430;
+  --ink-soft:#44505f;
+  --muted:#6b7787;
+  --line:#e2e7ee;
+  --brand:#1f6f8b;
+  --brand-dark:#155063;
+  --brand-soft:#eaf4f7;
+  --accent:#e0654a;
+  --accent-soft:#fdeee9;
+  --green:#2f8f6e;
+  --bg:#f7f9fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(24,44,66,.08);
+  --shadow-lg:0 18px 46px rgba(24,44,66,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--ink);
+}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#3aa0a8);
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,111,139,.35);
+}
+.logo span.accent{color:var(--brand)}
+.nav{display:flex;align-items:center;gap:.35rem}
+.nav a{
+  padding:.5rem .78rem;border-radius:10px;font-size:.95rem;color:var(--ink-soft);
+  font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-cta{
+  margin-left:.4rem;padding:.55rem 1.05rem;border-radius:999px;
+  background:var(--accent);color:#fff;font-weight:700;font-size:.92rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+  border:none;
+}
+.nav-cta:hover{background:#cf5540;transform:translateY(-2px);box-shadow:0 10px 20px rgba(224,101,74,.3);color:#fff}
+.burger{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;flex-direction:column;gap:5px;align-items:center;justify-content:center;
+}
+.burger span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 520px at 82% -10%,#dff1f6 0%,rgba(223,241,246,0) 62%),
+             radial-gradient(700px 400px at 8% 110%,#fdeee9 0%,rgba(253,238,233,0) 60%),
+             linear-gradient(180deg,#fbfdff 0%,#f7f9fb 100%);
+  padding:clamp(2.4rem,5vw,4.4rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  padding:.4rem .9rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  border:1px solid #cfe6ee;
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.55}}
+h1{
+  font-size:clamp(1.9rem,3.6vw,2.95rem);line-height:1.24;
+  margin:.9rem 0 .8rem;letter-spacing:-.5px;font-weight:800;
+}
+h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.32em;background:#bfe3ec;z-index:-1;border-radius:3px}
+.hero p.lead{font-size:1.03rem;color:var(--ink-soft);margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  transition:transform .18s,box-shadow .18s,background .18s;border:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(31,111,139,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1.5px solid #cfe0e7}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.83rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow-lg);
+  aspect-ratio:4/3.2;object-fit:cover;width:100%;
+}
+.float-card{
+  position:absolute;left:-1rem;bottom:1.2rem;
+  background:#fff;border-radius:14px;box-shadow:var(--shadow-lg);
+  padding:.75rem .95rem;border:1px solid var(--line);
+  display:flex;align-items:center;gap:.7rem;max-width:78%;
+  animation:floaty 5s ease-in-out infinite;
+}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.float-card img{width:42px;height:42px;border-radius:50%;object-fit:cover;flex:none}
+.float-card b{font-size:.86rem;display:block;line-height:1.3}
+.float-card small{color:var(--muted);font-size:.76rem}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-tag{
+  font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--accent);
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.45rem,2.6vw,2rem);margin:0 0 .65rem;line-height:1.3;font-weight:800;letter-spacing:-.3px}
+h3{font-size:1.08rem;margin:0 0 .4rem;font-weight:750}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+/* About */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.about-grid img{border-radius:20px;aspect-ratio:5/4;object-fit:cover;box-shadow:var(--shadow)}
+.about-points{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.7rem}
+.about-points li{
+  display:flex;gap:.7rem;align-items:flex-start;
+  background:var(--brand-soft);border-radius:12px;padding:.7rem .9rem;font-size:.94rem;color:var(--ink-soft);
+}
+.about-points li::before{
+  content:"✓";color:var(--brand);font-weight:800;flex:none;
+  width:1.35rem;height:1.35rem;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:.78rem;
+}
+
+/* Services */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#cfe6ee}
+.card-icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.25rem;margin-bottom:.8rem;font-weight:800;
+}
+.card p{color:var(--muted);font-size:.93rem;margin:0 0 .9rem}
+.card .tag{
+  margin-top:auto;font-size:.78rem;color:var(--brand-dark);font-weight:700;
+  background:var(--brand-soft);border-radius:999px;padding:.22rem .7rem;align-self:flex-start;
+}
+
+/* Works filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem 1.05rem;font-size:.88rem;font-weight:650;color:var(--ink-soft);
+  transition:.2s;
+}
+.chip:hover{border-color:#bfe3ec;color:var(--brand-dark);background:var(--brand-soft)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+.work{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.work-img{position:relative;overflow:hidden}
+.work-img img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.work:hover .work-img img{transform:scale(1.06)}
+.work-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-size:.75rem;font-weight:800;padding:.25rem .7rem;border-radius:999px;
+}
+.work-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.work-body p{color:var(--muted);font-size:.9rem;margin:0 0 1rem}
+.work-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.36rem .8rem;font-size:.82rem;color:var(--ink-soft);font-weight:650;
+  display:inline-flex;align-items:center;gap:.32rem;transition:.18s;
+}
+.act:hover{background:var(--brand-soft);border-color:#bfe3ec;color:var(--brand-dark)}
+.act.liked{background:var(--accent-soft);border-color:#f5c3b5;color:#c1492f}
+.act.saved{background:#eaf7f1;border-color:#bfe4d4;color:var(--green)}
+.act .num{font-variant-numeric:tabular-nums}
+
+/* News */
+.news{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  padding:1.1rem 1.2rem;border-radius:14px;border:1px solid var(--line);background:var(--bg);
+  transition:border-color .2s,transform .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#cfe6ee;transform:translateX(4px);box-shadow:var(--shadow)}
+.news-date{
+  text-align:center;background:#fff;border-radius:12px;padding:.45rem .7rem;min-width:62px;
+  border:1px solid var(--line);line-height:1.25;
+}
+.news-date b{display:block;font-size:1.1rem;color:var(--brand-dark)}
+.news-date span{font-size:.72rem;color:var(--muted)}
+.news-item h3{margin:0 0 .2rem}
+.news-item p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s}
+.faq-item.open{border-color:#bfe3ec;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .ico{
+  flex:none;width:26px;height:26px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;transition:transform .25s;
+}
+.faq-item.open .ico{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.15rem}
+.faq-a p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),#237a94 55%,#2b95a1);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:rgba(255,255,255,.86);margin:0 0 1.2rem}
+.cta-side{display:grid;gap:.7rem}
+.cta-side .mini{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);
+  border-radius:12px;padding:.75rem .95rem;font-size:.88rem;color:#eaf6f9;
+}
+.cta-side .mini b{display:block;color:#fff}
+
+/* Footer */
+.site-footer{background:#16212c;color:#b9c6d3;padding:clamp(2.2rem,4vw,3rem) 0 1.4rem;margin-top:clamp(2rem,4vw,3.4rem)}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer a{color:#b9c6d3;font-size:.9rem;display:block;padding:.22rem 0;transition:color .2s}
+.site-footer a:hover{color:#7fd3e2}
+.site-footer p{font-size:.9rem;color:#8fa0b2;margin:0 0 .9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#7f8fa0;
+}
+.social-row{display:flex;gap:.5rem;margin-top:.6rem}
+.social-row button{
+  width:38px;height:38px;border-radius:11px;border:1px solid rgba(255,255,255,.16);
+  background:rgba(255,255,255,.06);color:#cfe3ec;font-size:.85rem;font-weight:700;transition:.2s;
+}
+.social-row button:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#16212c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:650;box-shadow:var(--shadow-lg);z-index:200;
+  transition:transform .32s cubic-bezier(.2,.9,.3,1.2);white-space:nowrap;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(22,33,44,.55);backdrop-filter:blur(4px);
+  display:grid;place-items:center;padding:1.2rem;z-index:180;opacity:0;visibility:hidden;transition:.25s;
+}
+.modal-mask.show{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:1.7rem;
+  box-shadow:var(--shadow-lg);transform:translateY(18px) scale(.97);transition:.28s;
+}
+.modal-mask.show .modal{transform:none}
+.modal h3{font-size:1.2rem;margin-bottom:.5rem}
+.modal p{color:var(--muted);font-size:.92rem;margin:0 0 1.1rem}
+.field{margin-bottom:.85rem}
+.field label{display:block;font-size:.85rem;font-weight:700;margin-bottom:.32rem;color:var(--ink-soft)}
+.field input,.field textarea,.field select{
+  width:100%;border:1.5px solid var(--line);border-radius:11px;padding:.62rem .85rem;
+  font-family:inherit;font-size:.93rem;color:var(--ink);background:#fbfdfe;transition:border-color .2s;
+}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--brand);background:#fff}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem}
+.modal-close{
+  position:absolute;top:1rem;right:1rem;width:34px;height:34px;border-radius:50%;
+  border:none;background:#eef3f7;color:var(--ink-soft);font-size:1rem;font-weight:800;
+}
+.modal-close:hover{background:#e2e9ef}
+.modal-wrap{position:relative}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(31,111,139,.35);z-index:120;
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:.28s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .float-card{left:auto;right:.8rem;bottom:-.8rem}
+  .about-grid{grid-template-columns:1fr}
+  .about-grid img{order:-1}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .burger{display:flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    padding:.8rem 1.2rem 1.2rem;
+    box-shadow:0 18px 30px rgba(24,44,66,.1);
+    max-height:0;overflow:hidden;opacity:0;visibility:hidden;
+    transition:max-height .35s ease,opacity .25s,visibility .25s;
+  }
+  .nav.open{max-height:520px;opacity:1;visibility:visible}
+  .nav a{padding:.72rem .8rem}
+  .nav-cta{margin:.5rem 0 0;text-align:center;padding:.75rem}
+}
+@media (max-width:560px){
+  body{font-size:15px}
+  .wrap{width:min(100% - 1.6rem,var(--maxw))}
+  .header-inner{padding:.65rem 0}
+  .logo{font-size:1rem}
+  .hero{padding-top:1.8rem}
+  .hero-stats{gap:1.1rem}
+  .stat b{font-size:1.25rem}
+  .float-card{position:static;margin-top:.9rem;max-width:100%;animation:none}
+  .news-item{grid-template-columns:1fr}
+  .news-date{display:flex;gap:.4rem;align-items:baseline;justify-content:center}
+  .footer-grid{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+  .hero-actions{gap:.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"溫芮欣M豆传媒",
+  "alternateName":"温芮欣M豆传媒",
+  "description":"溫芮欣M豆传媒是专注影像创作与内容出品的品牌，提供短片制作、视觉策划、艺人合作与内容分发服务。",
+  "foundingDate":"2021-03-18",
+  "founder":{"@type":"Person","name":"温芮欣"},
+  "address":{"@type":"PostalAddress","addressCountry":"CN","addressLocality":"上海","addressRegion":"上海"},
+  "sameAs":["https://example.com/wenruixin","https://example.com/mdoumedia"],
+  "areaServed":"CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"溫芮欣M豆传媒",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="溫芮欣M豆传媒 首页">
+      <span class="logo-mark" aria-hidden="true">温豆</span>
+      <span>溫芮欣<span class="accent">M豆传媒</span></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">关于我们</a>
+      <a href="#services">业务板块</a>
+      <a href="#works">作品案例</a>
+      <a href="#news">品牌动态</a>
+      <a href="#faq">常见问题</a>
+      <button class="nav-cta" data-open="contact">合作咨询</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>影像内容出品 · 温芮欣主理</span>
+        <h1 id="heroTitle">溫芮欣M豆传媒：把每一帧影像，做成<em>有温度</em>的作品</h1>
+        <p class="lead">溫芮欣M豆传媒成立于2021年，围绕温芮欣的创作理念，提供短片制作、视觉策划、内容分发与艺人合作服务。我们相信影像不只是记录，更是一种可以被反复观看的情绪与记忆。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">查看代表作品 →</a>
+          <a href="#services" class="btn btn-ghost">了解业务板块</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div class="stat" role="listitem"><b>180+</b><span>累计出品短片</span></div>
+          <div class="stat" role="listitem"><b>42</b><span>合作品牌与艺人</span></div>
+          <div class="stat" role="listitem"><b>3200万</b><span>全网内容播放量</span></div>
+          <div class="stat" role="listitem"><b>5年</b><span>持续创作经验</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=70" width="1000" height="800" loading="eager" decoding="async" alt="温芮欣M豆传媒摄影棚内的电影摄影机与拍摄现场灯光">
+        <div class="float-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=70" width="160" height="160" loading="lazy" decoding="async" alt="温芮欣本人在内容策划会上的侧脸肖像">
+          <div>
+            <b>温芮欣 · 主理人</b>
+            <small>总导演 / 视觉策划</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about" aria-labelledby="aboutTitle">
+    <div class="wrap about-grid">
+      <div class="reveal">
+        <span class="sec-tag">About Brand</span>
+        <h2 id="aboutTitle">关于溫芮欣M豆传媒</h2>
+        <p>溫芮欣M豆传媒并不是一家追求流水线的制作机构。我们把温芮欣长期积累的影像直觉放在最前面，从题材选择、镜头语言到后期调色，都坚持“先有情绪，再有画面”的创作顺序，让成片在信息密集的内容环境里依然能被记住。</p>
+        <ul class="about-points">
+          <li><span>以温芮欣为核心的导演与策划团队，每个项目由主理人亲自参与前期沟通。</span></li>
+          <li><span>自建小型摄影棚与调色工作区，可完成从拍摄到成片交付的完整流程。</span></li>
+          <li><span>坚持“一次创作，多次分发”的内容策略，让同一支影像适配不同平台节奏。</span></li>
+          <li><span>尊重合作方表达空间，不做模板化套用，不做脱离真实的情绪渲染。</span></li>
+        </ul>
+      </div>
+      <img class="reveal" src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=70" width="900" height="720" loading="lazy" decoding="async" alt="温芮欣M豆传媒团队在剪辑室内讨论影像素材的画面">
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Services</span>
+        <h2 id="servicesTitle">四大业务板块，围绕内容全链路展开</h2>
+        <p>溫芮欣M豆传媒的服务不局限于拍摄本身，而是围绕一支影像从构思到落地的全过程，帮助品牌与个人找到最适合的表达方式。</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">影</div>
+          <h3>短片与纪录片制作</h3>
+          <p>从概念脚本到成片交付，覆盖品牌短片、人物纪录、城市影像等类型，注重画面质感与叙事节奏的统一。</p>
+          <span class="tag">主推业务</span>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">视</div>
+          <h3>视觉策划与美术指导</h3>
+          <p>负责场景搭建、服装造型、色彩方案与镜头调度，让影像在视觉上形成可辨识的风格记忆点。</p>
+          <span class="tag">风格塑造</span>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">艺</div>
+          <h3>艺人合作与内容共创</h3>
+          <p>为创作者与艺人提供内容企划、拍摄配合与形象短片制作，协助个人表达更具连续性和辨识度。</p>
+          <span class="tag">长期合作</span>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">发</div>
+          <h3>内容分发与数据复盘</h3>
+          <p>基于不同平台的观看习惯调整剪辑版本与封面策略，并在发布后提供播放与互动数据的复盘建议。</p>
+          <span class="tag">效果追踪</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Portfolio</span>
+        <h2 id="worksTitle">代表作品：以温芮欣的镜头语言讲述真实故事</h2>
+        <p>以下为溫芮欣M豆传媒近年完成的代表项目，可按类型筛选查看。点击卡片上的互动按钮，可以为你喜欢的作品点赞或收藏。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="作品类型筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部作品</button>
+        <button class="chip" data-filter="brand" role="tab" aria-selected="false">品牌短片</button>
+        <button class="chip" data-filter="doc" role="tab" aria-selected="false">人物纪录</button>
+        <button class="chip" data-filter="city" role="tab" aria-selected="false">城市影像</button>
+        <button class="chip" data-filter="artist" role="tab" aria-selected="false">艺人共创</button>
+      </div>
+
+      <div class="works" id="workGrid">
+        <article class="work" data-cat="brand">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=70" width="700" height="440" loading="lazy" decoding="async" alt="品牌短片拍摄现场中摄影机对准模特的特写画面">
+            <span class="work-badge">品牌短片</span>
+          </div>
+          <div class="work-body">
+            <h3>《清晨之后》城市生活短片</h3>
+            <p>为生活方式品牌拍摄的清晨主题短片，以自然光与缓慢推镜呈现日常的宁静感。</p>
+            <div class="work-actions">
+              <button class="act like" data-count="86" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <span class="num">86</span></button>
+              <button class="act save" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="doc">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=700&q=70" width="700" height="440" loading="lazy" decoding="async" alt="人物纪录拍摄中摄影师与采访对象面对面交流的场景">
+            <span class="work-badge">人物纪录</span>
+          </div>
+          <div class="work-body">
+            <h3>《手作人》系列纪录影像</h3>
+            <p>记录三位手工艺人的工作日常，用纪实镜头还原手艺背后的耐心与坚持。</p>
+            <div class="work-actions">
+              <button class="act like" data-count="124" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <span class="num">124</span></button>
+              <button class="act save" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="city">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" width="700" height="440" loading="lazy" decoding="async" alt="城市夜景航拍影像中的高楼灯光与街道车流">
+            <span class="work-badge">城市影像</span>
+          </div>
+          <div class="work-body">
+            <h3>《夜行地图》城市夜景计划</h3>
+            <p>以夜拍视角串联城市街区，探讨灯光与人群在夜间形成的独特情绪。</p>
+            <div class="work-actions">
+              <button class="act like" data-count="57" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <span class="num">57</span></button>
+              <button class="act save" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="artist">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1500673922987-e212871fec22?auto=format&fit=crop&w=700&q=70" width="700" height="440" loading="lazy" decoding="async" alt="艺人共创项目中的舞台灯光与人物剪影画面">
+            <span class="work-badge">艺人共创</span>
+          </div>
+          <div class="work-body">
+            <h3>《声线之间》艺人形象短片</h3>
+            <p>为独立音乐人打造的形象短片，用冷暖对撞的色调呈现声音的质感与张力。</p>
+            <div class="work-actions">
+              <button class="act like" data-count="93" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <span class="num">93</span></button>
+              <button class="act save" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="brand">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1533929736458-ca588d08c8be?auto=format&fit=crop&w=700&q=70" width="700" height="440" loading="lazy" decoding="async" alt="品牌短片拍摄中的产品静物布光与桌面陈列">
+            <span class="work-badge">品牌短片</span>
+          </div>
+          <div class="work-body">
+            <h3>《器物有光》产品视觉短片</h3>
+            <p>围绕器物细节展开微距拍摄，强调材质与光影的关系，适合静物类品牌传播。</p>
+            <div class="work-actions">
+              <button class="act like" data-count="71" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <span class="num">71</span></button>
+              <button class="act save" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="doc">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70" width="700" height="440" loading="lazy" decoding="async" alt="人物纪录拍摄时使用的脚架与长焦镜头特写">
+            <span class="work-badge">人物纪录</span>
+          </div>
+          <div class="work-body">
+            <h3>《返途》返乡青年纪录</h3>
+            <p>跟随一位返乡创业者的四季变化，用克制的镜头讲述选择与坚持。</p>
+            <div class="work-actions">
+              <button class="act like" data-count="45" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <span class="num">45</span></button>
+              <button class="act save" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Journal</span>
+        <h2 id="newsTitle">品牌动态与创作手记</h2>
+        <p>来自温芮欣与团队的第一手创作记录，包括项目上线、幕后分享与内容行业的观察。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item reveal">
+          <div class="news-date"><b>18</b><span>2026.12</span></div>
+          <div>
+            <h3>温芮欣主导的年度人物纪录系列完成终剪</h3>
+            <p>该系列共五集，全部采用自然光与 handheld 手持拍摄，记录了五位普通创作者的一年，预计2027年第一季度上线。</p>
+          </div>
+        </article>
+        <article class="news-item reveal">
+          <div class="news-date"><b>06</b><span>2026.11</span></div>
+          <div>
+            <h3>溫芮欣M豆传媒发布内容分发观察报告</h3>
+            <p>报告整理了团队近两年在多个平台的内容表现，总结出以“情绪先行”为核心的剪辑节奏建议，并已向合作方开放分享。</p>
+          </div>
+        </article>
+        <article class="news-item reveal">
+          <div class="news-date"><b>22</b><span>2026.10</span></div>
+          <div>
+            <h3>《器物有光》获得年度视觉内容评选提名</h3>
+            <p>温芮欣担任导演的产品视觉短片因其克制的光影处理受到关注，团队表示将继续探索静物影像的叙事可能。</p>
+          </div>
+        </article>
+        <article class="news-item reveal">
+          <div class="news-date"><b>09</b><span>2026.09</span></div>
+          <div>
+            <h3>溫芮欣M豆传媒开放冬季合作档期</h3>
+            <p>本季合作方向包括品牌短片、人物纪录与城市影像三类，主理人温芮欣将参与全部项目的前期沟通与后期把关。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faqTitle">关于合作，你可能想了解的几个问题</h2>
+        <p>点击问题即可展开回答。若还有其他疑问，可通过页面底部的合作咨询入口与我们取得联系。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">溫芮欣M豆传媒的创作周期一般需要多久？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规品牌短片从前期沟通到成片交付约需三至五周，人物纪录项目因需要跟拍，周期通常在一个月以上。我们会在项目启动时给出明确的拍摄与剪辑排期，并保留机动调整的时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">温芮欣会参与每一个项目吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。温芮欣作为品牌主理人，参与所有项目的前期沟通、视觉方向确认与最终成片审核。具体执行由团队分工完成，但创作口径始终保持统一。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否承接个人创作者的合作？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>是的。我们与独立音乐人、摄影师、手作人等个人创作者都有持续合作，提供内容企划、拍摄配合与形象短片制作，帮助个人表达更具连续性和辨识度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片可以用于哪些平台？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们会根据合作方的传播需求提供不同版本，包括横屏完整版与竖屏短剪版，适配长视频平台与社交平台的观看习惯。版权归属与使用范围在合同阶段会明确约定。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta reveal">
+        <div>
+          <h2 id="ctaTitle">让我们一起，拍一支能被记住的影像</h2>
+          <p>溫芮欣M豆传媒冬季合作档期已开放。告诉我们你的想法，温芮欣会亲自参与前期沟通，为你梳理出最合适的影像方向。</p>
+          <button class="btn btn-ghost" data-open="contact">填写合作咨询</button>
+          <button class="btn" style="background:rgba(255,255,255,.16);color:#fff;margin-left:.4rem" id="copyLink">复制本页链接</button>
+        </div>
+        <div class="cta-side">
+          <div class="mini"><b>合作方向</b>品牌短片 / 人物纪录 / 城市影像 / 艺人共创</div>
+          <div class="mini"><b>响应时间</b>工作日 24 小时内回复</div>
+          <div class="mini"><b>主理人对接</b>温芮欣 全程参与前期沟通</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>溫芮欣M豆传媒</h4>
+        <p>专注影像创作与内容出品的品牌，以温芮欣的审美理念打造有温度的作品。我们相信每一支影像，都值得被认真对待。</p>
+        <div class="social-row" aria-label="社交平台">
+          <button type="button" aria-label="微博" data-share="微博">微</button>
+          <button type="button" aria-label="小红书" data-share="小红书">红</button>
+          <button type="button" aria-label="视频号" data-share="视频号">视</button>
+          <button type="button" aria-label="哔哩哔哩" data-share="哔哩哔哩">B</button>
+        </div>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#about">关于我们</a>
+        <a href="#services">业务板块</a>
+        <a href="#works">作品案例</a>
+        <a href="#news">品牌动态</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>业务方向</h4>
+        <a href="#services">短片与纪录片制作</a>
+        <a href="#services">视觉策划与美术指导</a>
+        <a href="#services">艺人合作与内容共创</a>
+        <a href="#services">内容分发与数据复盘</a>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <p>合作邮箱：hello@mdoumedia.example<br>工作地点：上海 · 影像创作中心<br>工作时间：周一至周五 10:00–19:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 溫芮欣M豆传媒 保留所有权利</span>
+      <span>温芮欣影像创作 · 内容出品 · 视觉策划</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal modal-wrap">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">合作咨询</h3>
+    <p>留下你的项目想法，溫芮欣M豆传媒会在工作日 24 小时内与你联系。</p>
+    <form id="contactForm">
+      <div class="field">
+        <label for="cName">称呼</label>
+        <input id="cName" name="name" type="text" placeholder="请输入你的称呼" required>
+      </div>
+      <div class="field">
+        <label for="cType">合作类型</label>
+        <select id="cType" name="type">
+          <option>品牌短片</option>
+          <option>人物纪录</option>
+          <option>城市影像</option>
+          <option>艺人共创</option>
+          <option>其他</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="cMsg">项目简述</label>
+        <textarea id="cMsg" name="message" rows="3" placeholder="简单描述项目背景与期望的影像风格" required></textarea>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="modalCancel">取消</button>
+        <button type="submit" class="btn btn-primary">提交咨询</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* ---------- Active nav on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if ('IntersectionObserver' in window){
+    var navObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(l){
+            l.classList.toggle('active', l.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ navObserver.observe(s); });
+  }
+
+  /* ---------- Reveal on scroll ---------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window){
+    var revObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          revObserver.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ revObserver.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- Works filter ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var works = document.querySelectorAll('#workGrid .work');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      works.forEach(function(w){
+        var match = (f === 'all' || w.getAttribute('data-cat') === f);
+        w.style.display = match ? '' : 'none';
+        if (match) shown++;
+      });
+      toast('已筛选显示 ' + shown + ' 个作品');
+    });
+  });
+
+  /* ---------- Like & Save ---------- */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10);
+    var num = btn.querySelector('.num');
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      num.textContent = on ? base + 1 : base;
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.querySelector('span').textContent = on ? '★' : '☆';
+      toast(on ? '已加入收藏，稍后可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if (!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Copy link ---------- */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制，可分享给合作方'); }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- Social share hint ---------- */
+  document.querySelectorAll('[data-share]').forEach(function(b){
+    b.addEventListener('click', function(){
+      toast('正在打开' + b.getAttribute('data-share') + '分享面板…');
+    });
+  });
+
+  /* ---------- Contact modal ---------- */
+  var modal = document.getElementById('contactModal');
+  var modalClose = document.getElementById('modalClose');
+  var modalCancel = document.getElementById('modalCancel');
+  var form = document.getElementById('contactForm');
+
+  function openModal(){
+    modal.classList.add('show');
+    var first = modal.querySelector('input');
+    if (first) setTimeout(function(){ first.focus(); }, 260);
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  document.querySelectorAll('[data-open="contact"]').forEach(function(b){
+    b.addEventListener('click', openModal);
+  });
+  modalClose.addEventListener('click', closeModal);
+  modalCancel.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if (e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (!form.checkValidity()){ form.reportValidity(); return; }
+    closeModal();
+    form.reset();
+    toast('咨询已提交，温芮欣M豆传媒将尽快与你联系');
+  });
+
+})();
+</script>
+</body>
+</html>
